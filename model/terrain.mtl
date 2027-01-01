@@ -1,0 +1,9 @@
+newmtl atlas511
+Kd 1 1 1
+d 1
+map_Kd texture.png
+map_d texture_alpha.png
+newmtl atlas255
+Kd 1 1 1
+d 1
+map_Kd texture.png
